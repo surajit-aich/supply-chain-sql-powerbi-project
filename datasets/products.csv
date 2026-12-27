@@ -1,0 +1,305 @@
+product_id,product_name,category,sub_category,unit_cost,unit_price,reorder_point,safety_stock,standard_lead_time_days,primary_supplier_id,holding_cost_rate
+P0001,Rice Bran Oil Classic 1 L  ,Grocery & Staples,Edible Oil,136.39,162,10,7,6,SUP005,0.22
+P0002,Fast Charger 33W Pro,Electronics & Accessories,Chargers,1172.4,1501,9,5,11,SUP027,0.24
+P0003,Smart Plug Pro,Electronics & Accessories,Smart Devices,1271.2,1667,6,4,18,SUP032,0.25
+P0004,Gel Toothpaste Premium 150 g,Personal Care,Oral Care,110.27,169,40,24,6,SUP015,0.2
+P0005,Wax Crayons Eco 24 pcs,Stationery & Office,ART SUPPLIES,81.22,126,19,14,6,SUP038,0.16
+P0006,Cumin Seeds Organic 500 g,Grocery & Staples,Spices,246.46,303,19,12,8,SUP004,0.2
+P0007,Sona Masoori Rice Organic 10 kg,Grocery & Staples,Rice,822.65,939,12,8,7,SUP003,0.21
+P0008,Box File Eco,Stationery & Office,Files & Folders,76.38,136,76,40,8,SUP037,0.17
+P0009,Micro USB Cable Basic,Electronics & Accessories,Cables,126.38,152,7,5,8,SUP030,0.27
+P0010,Chopping Board Standard  ,Home & Kitchen,KITCHEN TOOLS,169.18,237,7,5,11,SUP020,0.19
+P0011,Cream Biscuits Organic 150 g  ,Grocery & Staples,snacks,38.34,45,18,13,7,SUP002,0.22
+P0012,Highlighter Set Standard 5 pcs,Stationery & Office,PENS & MARKERS,83.76,Rs.120,46,28,6,SUP035,0.15
+P0013,Lightning Cable 1m Plus,Electronics & Accessories,Cables,320.66,434,4,3,8,SUP030,0.25
+P0014,Mobile Charger 20W Basic,Electronics & Accessories,Chargers,401.83,475,7,5,9,SUP029,0.26
+P0015,Chart Paper Eco 10 sheets,Stationery & Office,PAPER,51.36,79,21,16,8,SUP036,0.13
+P0016,Floor Cleaner Premium 2 L,Home & Kitchen,CLEANING,352.44,509,12,7,6,SUP022,0.19
+P0017,Ball Pen Blue Standard 50 pcs,Stationery & Office,Pens & Markers,138.97,213,15,11,6,SUP035,0.17
+P0018,Permanent Marker Premium,Stationery & Office,Pens & Markers,21.28,33,46,31,6,SUP035,0.13
+P0019,Double Bedsheet Premium 1 set,Home & Kitchen,bedding,801.18,1224,4,3,11,SUP023,0.16
+P0020,Rava Sooji Premium 1 kg,Grocery & Staples,FLOUR,57.66,69,21,14,7,SUP003,0.24
+P0021,Coconut Hair Oil Herbal 200 ml,Personal Care,Hair Oil,83.94,122,27,18,9,SUP018,0.2
+P0022,Dishwash Liquid Pro 1 L,Home & Kitchen,Cleaning,198.52,329,4,3,6,SUP022,0.19
+P0023,Coconut Hair Oil Classic 200 ml,Personal Care,Hair Oil,81.84,Rs.112,25,17,8,SUP013,0.19
+P0024,Extension Board 4 Socket Plus,Electronics & Accessories,POWER ACCESSORIES,524.77,704,10,6,9,SUP033,0.26
+P0025,Rava Sooji Classic 500 g,Grocery & Staples,Flour,24.21,29,41,25,7,SUP003,0.22
+P0026,Roasted Peanuts Classic 200 g,Grocery & Staples,Snacks,38.69,44,17,12,7,SUP002,0.22
+P0027,Wired Earphones Pro,Electronics & Accessories,Audio,378.03,498,6,4,18,SUP032,0.25
+P0028,Body Spray Herbal 150 ml,personal care,Deodorant,169.92,254,32,19,9,SUP016,0.18
+P0029,Wax Crayons Eco 12 pcs,Stationery & Office,Art Supplies,44.85,72,34,23,6,SUP038,0.13
+P0030,Amla Hair Oil Herbal 200 ml,Personal Care,Hair Oil,105.76,152,25,17,8,SUP013,0.21
+P0031,Mobile Charger 20W Pro,Electronics & Accessories,Chargers,617.33,851,8,5,11,SUP027,0.24
+P0032,Smart LED Bulb Plus,Electronics & Accessories,Smart Devices,712.57,921,9,5,18,SUP032,0.25
+P0033,Scrub Pad Premium 3 pcs,Home & Kitchen,Cleaning,34.68,52,24,14,6,SUP022,0.19
+P0034,Roasted Peanuts Premium 200 g,GROCERY & STAPLES,Snacks,44.28,54,15,11,7,SUP002,0.2
+P0035,Sunflower Oil Organic 5 L,Grocery & Staples,Edible Oil,830.49,977,6,4,6,SUP005,0.22
+P0036,Pillow Cover Premium 2 pcs,Home & Kitchen,Bedding,288.53,405,8,5,11,SUP023,0.2
+P0037,Rock Salt Classic 1 kg,Grocery & Staples,Sugar & Salt,59.05,Rs.68,25,16,7,SUP002,0.2
+P0038,Masoor Dal Organic 1 kg,Grocery & Staples,Pulses,137.74,163,18,12,6,SUP007,0.2
+P0039,Coriander Powder Classic 200 g,Grocery & Staples,Spices,41.68,48,18,13,8,SUP004,0.22
+P0040,Desi Ghee Premium 1 L,Grocery & Staples,Edible Oil,635.62,Rs.747,19,11,6,SUP005,0.2
+P0041,Moisturising Lotion Classic 200 ml,Personal Care,Skin Care,146.86,222,22,15,6,SUP017,0.21
+P0042,Smart Plug Basic,Electronics & Accessories,Smart Devices,842.71,1046,11,6,12,SUP031,0.25
+P0043,Coriander Powder Premium 200 g,Grocery & Staples,Spices,49.34,58,17,12,8,SUP004,0.23
+P0044,Toor Dal Organic 500 g,Grocery & Staples,Pulses,104.6,119,11,8,7,SUP002,0.22
+P0045,Fluoride Toothpaste Premium 200 g,Personal Care,Oral Care,179.63,246,14,10,6,SUP015,0.22
+P0046,Gel Pen Black Premium 5 pcs,Stationery & Office,Pens & Markers,43.96,79,88,47,6,SUP035,0.17
+P0047,Turmeric Powder Premium 500 g,Grocery & Staples,Spices,150.22,186,21,13,8,SUP004,0.2
+P0048,Chart Paper Standard 10 sheets,Stationery & Office,Paper,41.03,71,42,27,9,SUP034,0.13
+P0049,Neem Soap Classic 100 g,Personal Care,soap,25.01,35,28,20,9,SUP018,0.2
+P0050,Instant Coffee Organic 100 g,Grocery & Staples,tea & coffee,173.25,206,15,10,10,SUP006,0.21
+P0051,Smart Watch Plus,electronics & accessories,Smart Devices,2271.76,3241,7,4,18,SUP032,0.25
+P0052,Cream Biscuits Classic 150 g,Grocery & Staples,Snacks,27.11,Rs.31,23,16,7,SUP010,0.21
+P0053,Anti-Dandruff Shampoo Classic 180 ml,Personal Care,Shampoo,126.41,193,45,25,9,SUP018,0.19
+P0054,Emergency Light Premium,Home & Kitchen,LIGHTING,880.41,1214,4,3,9,SUP024,0.19
+P0055,Scrub Pad Standard 3 pcs,Home & Kitchen,Cleaning,25.2,40,23,14,6,SUP022,0.19
+P0056,Coconut Hair Oil Classic 500 ml,Personal Care,Hair Oil,191.32,257,23,15,9,SUP018,0.19
+P0057,Fleece Blanket Premium Double,Home & Kitchen,Bedding,1009.68,1424,5,3,11,SUP023,0.19
+P0058,Roll On Premium 50 ml,Personal Care,Deodorant,173.66,262,13,10,6,SUP012,0.19
+P0059,Instant Coffee Premium 50 g  ,Grocery & Staples,Tea & Coffee,78.58,97,16,11,10,SUP006,0.23
+P0060,Roasted Makhana Classic 100 g,grocery & staples,Snacks,82.3,99,65,32,7,SUP010,0.21
+P0061,Assam Tea Leaves Organic 1 kg,Grocery & Staples,Tea & Coffee,,715,11,7,8,SUP004,0.24
+P0062,Roll On Herbal 50 ml,Personal Care,Deodorant,165.87,231,21,14,9,SUP016,0.19
+P0063,Floor Cleaner Pro 1 L,Home & Kitchen,Cleaning,217.43,314,6,4,6,SUP022,0.17
+P0064,Pressure Cooker Standard 5 L,Home & Kitchen,Cookware,1864.81,2761,3,2,9,SUP026,0.16
+P0065,Hair Conditioner Classic 180 ml,Personal Care,Shampoo,163.77,228,21,14,9,SUP018,0.2
+P0066,Rava Sooji Organic 1 kg,Grocery & Staples,Flour,69.93,85,21,14,7,SUP003,0.22
+P0067,Whole Wheat Atta Classic 5 kg,Grocery & Staples,Flour,196.98,231,12,8,7,SUP002,0.21
+P0068,Surge  Protector Pro,Electronics & Accessories,Power Accessories,1161.72,1580,4,3,9,SUP033,0.25
+P0069,Mop Set Standard 1 set,Home & Kitchen,Cleaning,506.17,701,3,2,6,SUP022,0.16
+P0070,LED Bulb 9W Pro,Home & Kitchen,Lighting,117.2,166,34,16,9,SUP024,0.2
+P0071,Mobile Charger 20W Plus,Electronics & Accessories,Chargers,532.67,660,6,4,11,SUP027,0.27
+P0072,Soft Toothbrush Classic 4 pcs,Personal Care,Oral Care,91.44,126,46,27,6,SUP015,0.18
+P0073,Pressure Cooker Pro 5 L,Home & Kitchen,Cookware,3166.38,4710,10,5,11,SUP020,0.2
+P0074,Spiral Notebook A4 Standard,Stationery & Office,Notebooks,75.19,123,22,16,8,SUP039,0.15
+P0075,Turmeric Powder Classic 500 g,Grocery & Staples,Spices,119.63,141,20,13,8,SUP004,0.24
+P0076,Bathing Soap Herbal 125 g,Personal Care,Soap,38.09,57,107,52,9,SUP018,0.2
+P0077,Whole Wheat Atta Premium 5 kg,Grocery & Staples,Flour,255.33,302,10,7,7,SUP003,0.2
+P0078,LED Bulb 9W Pro 4 pcs,Home & Kitchen,Lighting,372.71,556,4,3,9,SUP024,0.16
+P0079,Floor Cleaner Standard 1 L,Home & Kitchen,Cleaning,122.86,204,13,8,6,SUP022,0.17
+P0080,Face Wash Classic 100 ml,Personal Care,Skin Care,117.61,173,21,14,9,SUP011,0.22
+P0081,Neckband Headset Plus,Electronics & Accessories,Audio,1011.56,1284,6,4,18,SUP032,0.26
+P0082,Fluoride Toothpaste Classic 100 g,Personal Care,Oral Care,59.71,91,50,29,6,SUP015,0.22
+P0083,Car Charger Pro,Electronics & Accessories,Chargers,637.65,Rs.781,8,5,9,SUP029,0.23
+P0084,Pillow Cover Pro 2 pcs,Home & Kitchen,Bedding,309.23,Rs.457,4,3,11,SUP023,0.19
+P0085,Anti-Dandruff Shampoo Herbal 340 ml,Personal Care,Shampoo,259.39,398,14,10,9,SUP018,0.21
+P0086,Fluoride Toothpaste Classic 200 g,Personal Care,Oral Care,112.81,172,12,9,6,SUP015,0.18
+P0087,Sunscreen SPF 50 Premium 50 ml,Personal Care,Skin Care,338.9,470,11,8,6,SUP017,0.2
+P0088,Pressure Cooker Standard 3 L,Home & Kitchen,Cookware,1263.97,1839,4,3,11,SUP020,0.16
+P0089,Handwash Liquid Herbal 200 ml,Personal Care,Soap,77.92,112,19,14,8,SUP014,0.21
+P0090,Red Chilli Powder Classic 500 g,Grocery & Staples,Spices,123.23,153,27,16,8,SUP004,0.2
+P0091,Water Colours Premium 12 shades,Stationery & Office,Art Supplies,,113,19,14,6,SUP038,0.16
+P0092,Long Notebook Premium 200 pages,Stationery & Office,Notebooks,56.75,94,29,20,8,SUP039,0.15
+P0093,Steel Water Bottle Standard 1 L,Home & Kitchen,Storage,249.14,369,6,4,8,SUP019,0.2
+P0094,Chopping Board Pro,Home & Kitchen,Kitchen Tools,239.67,385,10,6,8,SUP019,0.17
+P0095,Power Bank 20000 mAh Basic,Electronics & Accessories,Power Banks,1195.2,1475,5,3,18,SUP032,0.26
+P0096,Moisturising Lotion Herbal 200 ml,Personal Care,Skin Care,167.95,257,17,12,6,SUP017,0.18
+P0097,Bathing Soap Herbal 100 g,Personal Care,Soap,33.18,46,47,29,8,SUP014,0.18
+P0098,Double Bedsheet Pro 1 set,Home & Kitchen,Bedding,920.91,1500,4,3,11,SUP023,0.2
+P0099,Coriander Powder Organic 200 g  ,Grocery & Staples,Spices,60.32,71,45,25,8,SUP004,0.23
+P0100,Smart Watch Pro,Electronics & Accessories,Smart Devices,3331.2,4242,3,2,12,SUP031,0.24
+P0101,USB-C Cable 1m Pro,Electronics & Accessories,Cables,255.7,322,14,8,8,SUP030,0.24
+P0102,Maida Premium 1 kg,Grocery & Staples,Flour,49.9,58,18,13,7,SUP002,0.22
+P0103,Cumin Seeds Classic 100 g,Grocery & Staples,Spices,40.9,47,66,34,8,SUP004,0.21
+P0104,Bathing Soap Classic 100 g,Personal Care,Soap,27.92,Rs.42,47,29,9,SUP018,0.19
+P0105,Besan Premium 500 g,Grocery & Staples,Flour,51.55,64,26,17,7,SUP003,0.22
+P0106,Dishwash Liquid Premium 1 L  ,Home & Kitchen,Cleaning,201.04,281,4,3,6,SUP022,0.16
+P0107,Besan Organic 500 g,Grocery & Staples,Flour,56.34,70,12,9,7,SUP002,0.24
+P0108,Dishwash Liquid Standard 1 L,Home & Kitchen,Cleaning,156.4,211,4,3,6,SUP022,0.19
+P0109,Spike Guard 6 Socket Plus,Electronics & Accessories,Power Accessories,645.43,897,9,5,11,SUP027,0.26
+P0110,HDMI Cable 2m Basic,Electronics & Accessories,Cables,278.52,385,6,4,8,SUP030,0.26
+P0111,Body Spray Classic 150 ml,Personal Care,Deodorant,160.29,226,12,9,6,SUP012,0.18
+P0112,Wi-Fi Router Basic,Electronics & Accessories,Smart Devices,1652.97,2018,3,2,12,SUP031,0.24
+P0113,Sketch Pens Premium 12 pcs,Stationery & Office,Art Supplies,58.37,93,34,23,6,SUP038,0.14
+P0114,Rock Salt Organic 1 kg,Grocery & Staples,Sugar & Salt,90.53,103,86,39,7,SUP010,0.23
+P0115,Groundnut Oil Classic 1 L,Grocery & Staples,Edible Oil,172.78,202,23,14,6,SUP005,0.2
+P0116,Rice Bran Oil Premium 1 L,Grocery & Staples,Edible Oil,174.58,203,11,8,6,SUP005,0.21
+P0117,Red Chilli Powder Organic 100 g,Grocery & Staples,Spices,43.54,52,20,14,8,SUP004,0.24
+P0118,Ruled Notebook Premium 240 pages,Stationery & Office,Notebooks,48.17,81,27,19,9,SUP034,0.14
+P0119,Rice Bran Oil Organic 1 L,Grocery & Staples,Edible Oil,206.27,236,8,6,6,SUP009,0.21
+P0120,Almond Hair Oil Herbal 300 ml,Personal Care,Hair Oil,348.75,521,278,86,9,SUP018,0.18
+P0121,Bathing Soap Premium 100 g,Personal Care,Soap,39.35,56,148,65,9,SUP018,0.21
+P0122,Floor Cleaner Pro 2 L,Home & Kitchen,Cleaning,426.51,Rs.625,4,3,6,SUP022,0.2
+P0123,Fluoride Toothpaste Premium 100 g,Personal Care,Oral Care,84.91,129,23,16,6,SUP015,0.21
+P0124,Steel Kadai Premium 24 cm,Home & Kitchen,Cookware,859.31,1150,6,4,8,SUP019,0.2
+P0125,Anti-Dandruff Shampoo Premium 340 ml,Personal Care,Shampoo,334.86,497,16,11,6,SUP017,0.2
+P0126,Desi Ghee Organic 1 L,Grocery & Staples,Edible Oil,809.88,935,50,23,6,SUP005,0.22
+P0127,Pressure Cooker Pro 3 L,Home & Kitchen,Cookware,2039.55,2748,3,2,11,SUP020,0.18
+P0128,Kabuli Chana Premium 1 kg,Grocery & Staples,Pulses,165.89,192,13,9,7,SUP002,0.23
+P0129,Almond Hair Oil Classic 100 ml,Personal Care,Hair Oil,106.9,162,20,14,9,SUP011,0.22
+P0130,Turmeric Powder Premium 100 g,Grocery & Staples,Spices,32.71,39,111,50,8,SUP004,0.24
+P0131,Coconut Hair Oil Herbal 500 ml,Personal Care,Hair Oil,209.29,295,17,12,8,SUP013,0.19
+P0132,Poha Thick Classic 1 kg,GROCERY & STAPLES,Rice,58.75,67,191,73,7,SUP001,0.24
+P0133,Water Colours Eco 12 shades,Stationery & Office,Art Supplies,69.14,108,29,20,6,SUP038,0.14
+P0134,Toilet Cleaner Premium 500 ml,Home & Kitchen,Cleaning,87.73,131,9,6,6,SUP022,0.17
+P0135,Spike Guard 6 Socket Pro,Electronics & Accessories,Power Accessories,940.62,1184,5,3,9,SUP033,0.23
+P0136,USB-C Cable 1m Basic,Electronics & Accessories,Cables,158.5,208,6,4,8,SUP030,0.24
+P0137,Basmati Rice Organic 5 kg,Grocery & Staples,Rice,767.45,894,19,11,7,SUP001,0.2
+P0138,Ball Pen Blue Premium 10 pcs,Stationery & Office,Pens & Markers,40.08,Rs.67,26,19,6,SUP035,0.13
+P0139,Iodised Salt Classic 1 kg,Grocery & Staples,Sugar & Salt,21.67,25,562,185,7,SUP010,0.2
+P0140,Brown Rice Classic 1 kg,Grocery & Staples,Rice,104.92,123,13,9,7,SUP001,0.2
+P0141,Soft  Toothbrush Herbal,Personal Care,Oral Care,24.85,38,175,80,6,SUP015,0.22
+P0142,Turmeric Powder Organic 500 g,Grocery & Staples,Spices,159.02,198,11,8,8,SUP004,0.2
+P0143,Bluetooth Earbuds Basic  ,Electronics & Accessories,Audio,1087.45,1518,21,9,18,SUP032,0.27
+P0144,Sona  Masoori Rice Premium 10 kg,Grocery & Staples,Rice,627.66,772,11,7,7,SUP003,0.24
+P0145,Extension Board 4 Socket Basic,Electronics & Accessories,Power Accessories,438.98,549,6,4,9,SUP033,0.24
+P0146,Red Chilli Powder Premium 100 g,Grocery & Staples,Spices,38.41,47,26,17,8,SUP004,0.2
+P0147,Chopping Board Premium,Home & Kitchen,Kitchen Tools,202.63,312,6,4,10,SUP025,0.16
+P0148,Toor Dal Premium 1 kg,Grocery & Staples,Pulses,171.16,197,58,28,7,SUP002,0.2
+P0149,Anti-Dandruff Shampoo Premium 180 ml,Personal Care,Shampoo,205.3,277,16,11,9,SUP018,0.2
+P0150,Mop Set Pro 1 set  ,Home & Kitchen,Cleaning,731.41,1151,3,2,6,SUP022,0.16
+P0151,Cold Cream Premium 100 ml,Personal Care,Skin Care,177.65,251,14,10,6,SUP017,0.19
+P0152,Fast Charger 33W Basic,Electronics & Accessories,Chargers,634.03,863,26,11,11,SUP027,0.23
+P0153,Non-Stick Tawa Standard 28 cm,Home & Kitchen,Cookware,405.01,672,37,15,8,SUP019,0.16
+P0154,Permanent Marker Eco 10 pcs,Stationery & Office,Pens & Markers,139.11,240,11,9,6,SUP035,0.14
+P0155,Clear Bag Folder Eco 10 pcs,Stationery & Office,Files & Folders,117.18,179,19,14,9,SUP040,0.16
+P0156,Ruled Notebook Premium 172 pages,Stationery & Office,Notebooks,33.9,60,31,22,8,SUP039,0.14
+P0157,Moong Dal Premium 500 g,grocery & staples,Pulses,74.05,85,43,24,6,SUP007,0.21
+P0158,Spike Guard 6 Socket Basic,Electronics & Accessories,Power Accessories,501.96,713,4,3,11,SUP027,0.27
+P0159,Face Wash Herbal 100 ml,Personal Care,Skin Care,149.97,214,31,19,6,SUP017,0.19
+P0160,Wired  Earphones Plus,Electronics & Accessories,Audio,283.06,397,10,6,18,SUP032,0.27
+P0161,Handwash Liquid Herbal 750 ml,Personal Care,Soap,276.28,391,51,26,9,SUP018,0.21
+P0162,Almond Hair Oil Herbal 100 ml,Personal Care,Hair Oil,125.16,185,197,74,8,SUP013,0.19
+P0163,Pressure Cooker Premium 5 L,Home & Kitchen,Cookware,2715.53,3885,3,2,8,SUP019,0.17
+P0164,Wired Earphones Basic,Electronics & Accessories,Audio,226.85,311,15,8,18,SUP032,0.24
+P0165,Sunflower Oil Organic 1 L,Grocery & Staples,Edible Oil,174.49,208,21,13,6,SUP005,0.22
+P0166,Garam Masala Organic 100 g,Grocery & Staples,Spices,83.57,97,19,13,8,SUP004,0.2
+P0167,Hair Conditioner Herbal 180 ml,Personal Care,Shampoo,178.19,246,29,18,9,SUP018,0.22
+P0168,Surge  Protector Basic,Electronics & Accessories,Power Accessories,793.35,941,59,20,9,SUP033,0.23
+P0169,Whole Wheat Atta Classic 10 kg,Grocery & Staples,Flour,380.3,450,33,17,7,SUP003,0.2
+P0170,Green Tea Bags Classic 100 pcs,Grocery & Staples,Tea & Coffee,516.17,627,16,10,7,SUP008,0.24
+P0171,Lightning Cable 1m Basic,Electronics & Accessories,Cables,279.13,335,9,6,8,SUP030,0.25
+P0172,Moisturising Lotion Premium 400 ml,PERSONAL CARE,Skin Care,415.9,587,13,9,6,SUP017,0.19
+P0173,Garam Masala Classic 100 g,Grocery & Staples,Spices,54.28,67,12,9,8,SUP004,0.22
+P0174,Highlighter Set Premium 5 pcs,Stationery & Office,Pens & Markers,88.18,152,36,23,6,SUP035,0.15
+P0175,Ring Binder Premium,stationery & office,Files & Folders,114.45,188,61,33,9,SUP040,0.17
+P0176,Sticky Notes Standard 100 sheets,Stationery & Office,Paper,34.75,62,38,25,9,SUP034,0.13
+P0177,Steel Water Bottle Premium 1 L,Home & Kitchen,Storage,300.79,471,6,4,8,SUP019,0.18
+P0178,Geometry Box Premium 1 set,Stationery & Office,Art Supplies,92.13,163,267,105,6,SUP038,0.17
+P0179,Bluetooth Earbuds Plus,Electronics & Accessories,Audio,1540.05,1876,7,4,18,SUP032,0.23
+P0180,Dishwash Liquid Standard 500 ml  ,home & kitchen,Cleaning,81.75,115,23,13,6,SUP022,0.17
+P0181,Scrub Pad Pro 3 pcs,Home & Kitchen,Cleaning,44.53,61,16,10,6,SUP022,0.2
+P0182,Smart LED Bulb Pro,Electronics & Accessories,Smart Devices,904.73,1216,49,16,18,SUP032,0.25
+P0183,Almond  Hair Oil Classic 300 ml,Personal Care,Hair Oil,290.62,424,14,10,9,SUP011,0.21
+P0184,Fleece Blanket Pro Single,Home & Kitchen,Bedding,919.64,1270,6,4,11,SUP023,0.2
+P0185,Jaggery Block Organic 1 kg,Grocery & Staples,Sugar & Salt,95.33,113,28,17,7,SUP002,0.22
+P0186,Spiral Notebook A4 Premium,Stationery & Office,Notebooks,,150,28,19,8,SUP039,0.14
+P0187,Moisturising Lotion Classic 400 ml,Personal Care,Skin Care,294.19,430,9,7,6,SUP017,0.18
+P0188,Instant Coffee Classic 50 g,Grocery & Staples,Tea & Coffee,65.84,76,33,20,7,SUP008,0.22
+P0189,Handwash Liquid Classic 750 ml,Personal Care,Soap,234.91,332,37,21,8,SUP014,0.2
+P0190,Steel Container Set Pro 3 pcs,Home & Kitchen,Storage,494.24,684,4,3,8,SUP019,0.2
+P0191,Ball Pen Blue Standard 10 pcs  ,Stationery & Office,Pens & Markers,29.73,50,52,33,6,SUP035,0.13
+P0192,Clear Bag Folder Premium 10 pcs,Stationery & Office,Files & Folders,109.74,198,24,16,9,SUP040,0.13
+P0193,Brown Rice Premium 1 kg,Grocery & Staples,Rice,131.03,150,25,15,7,SUP001,0.24
+P0194,Steel Container Set Standard 5 pcs,Home & Kitchen,Storage,482.36,736,25,11,8,SUP019,0.16
+P0195,Besan Premium 1 kg,grocery & staples,Flour,103.82,119,19,13,7,SUP002,0.2
+P0196,Knife Set Standard 3 pcs,Home & Kitchen,Kitchen Tools,279.57,382,6,4,10,SUP025,0.16
+P0197,Assam Tea Leaves Premium 1 kg,Grocery & Staples,Tea & Coffee,505.64,613,10,7,7,SUP008,0.2
+P0198,Gel Pen Black Standard 10 pcs,Stationery & Office,Pens & Markers,63.5,110,20,15,6,SUP035,0.14
+P0199,Rava Sooji Premium 500 g,Grocery & Staples,Flour,31.49,38,18,13,7,SUP003,0.24
+P0200,Herbal Shampoo Herbal 180 ml  ,Personal Care,Shampoo,133.56,189,23,15,9,SUP018,0.21
+P0201,Permanent Marker Premium 10 pcs  ,Stationery & Office,Pens & Markers,179.5,269,13,10,6,SUP035,0.16
+P0202,Box File Premium,Stationery & Office,Files & Folders,90.65,151,195,76,9,SUP040,0.16
+P0203,Micro USB Cable Pro,Electronics & Accessories,Cables,175.29,247,6,4,8,SUP030,0.24
+P0204,Chana Dal Premium 1 kg,Grocery & Staples,Pulses,101.4,122,56,28,7,SUP001,0.23
+P0205,Fluoride Toothpaste Herbal 100 g,Personal Care,Oral Care,75.36,Rs.108,34,22,6,SUP015,0.19
+P0206,Body Spray Premium 150 ml,Personal Care,Deodorant,190.84,293,12,9,6,SUP012,0.22
+P0207,USB-C  Cable 1m Plus,electronics & accessories,Cables,189.69,266,4,3,8,SUP030,0.27
+P0208,Almond Hair Oil Premium 100 ml,Personal Care,Hair Oil,164.1,226,31,19,9,SUP018,0.22
+P0209,Emergency Light Standard,home & kitchen,Lighting,547.55,868,6,4,9,SUP024,0.2
+P0210,Floor Cleaner Premium 1 L,Home & Kitchen,Cleaning,154.79,248,7,5,6,SUP022,0.16
+P0211,Besan Classic 1 kg,Grocery & Staples,Flour,80.33,95,30,18,7,SUP003,0.21
+P0212,Car Charger Plus,Electronics & Accessories,Chargers,418.56,575,4,3,9,SUP029,0.23
+P0213,LED Tube Light 20W Standard,Home & Kitchen,Lighting,232.81,Rs.352,8,5,9,SUP024,0.17
+P0214,Gel Toothpaste Classic 150 g,Personal Care,Oral Care,88.97,122,23,16,6,SUP015,0.19
+P0215,HDMI Cable 2m Plus  ,Electronics & Accessories,Cables,403.85,495,6,4,8,SUP030,0.24
+P0216,Sketch Pens Standard 12 pcs,Stationery & Office,Art Supplies,46.23,68,37,25,6,SUP038,0.17
+P0217,Ring Binder Standard,Stationery & Office,Files & Folders,81.48,139,33,22,8,SUP037,0.14
+P0218,Gel Pen Black Standard 5 pcs,Stationery & Office,Pens & Markers,40.41,59,21,16,6,SUP035,0.16
+P0219,Bluetooth Earbuds Pro,Electronics & Accessories,Audio,1986.44,2604,5,3,18,SUP032,0.27
+P0220,Assam Tea Leaves Organic 250 g,GROCERY & STAPLES,Tea & Coffee,173.94,200,19,12,7,SUP008,0.2
+P0221,Steel Grater Standard,Home & Kitchen,Kitchen Tools,95.53,Rs.154,13,8,11,SUP020,0.17
+P0222,Gel Toothpaste Herbal 150 g,Personal Care,Oral Care,103.21,144,33,21,6,SUP015,0.19
+P0223,Plastic Storage Jar Standard 2 L,Home & Kitchen,Storage,176.18,236,6,4,8,SUP019,0.16
+P0224,Sandal Soap Premium 125 g,Personal Care,Soap,48.87,75,20,15,8,SUP014,0.2
+P0225,Vegetable Peeler Premium,Home & Kitchen,Kitchen Tools,70.92,102,7,5,11,SUP020,0.2
+P0226,Printer Paper A4 75 GSM Premium 500 sheets,Stationery & Office,Paper,284.67,412,15,11,9,SUP034,0.17
+P0227,Sticky Notes Eco 100 sheets,Stationery & Office,Paper,40.11,70,18,14,8,SUP036,0.14
+P0228,Handwash Liquid Premium 750 ml,Personal Care,Soap,313.68,453,22,14,8,SUP014,0.22
+P0229,Fast Charger 33W Plus,Electronics & Accessories,Chargers,845.03,1121,13,7,9,SUP029,0.25
+P0230,Kabuli Chana Organic 1 kg,Grocery & Staples,Pulses,166.17,207,11,8,6,SUP007,0.24
+P0231,Maida  Classic 1 kg,Grocery & Staples,Flour,37.02,45,248,92,7,SUP003,0.22
+P0232,Extension Board 4 Socket Pro,Electronics & Accessories,Power Accessories,757.32,945,6,4,9,SUP033,0.25
+P0233,Green Tea Bags Premium 100 pcs,Grocery & Staples,Tea & Coffee,621.76,718,10,7,8,SUP004,0.2
+P0234,Cold Cream Classic 100 ml,Personal Care,Skin Care,123.57,184,15,11,9,SUP011,0.21
+P0235,Sona Masoori Rice Premium 5 kg,Grocery & Staples,Rice,335.18,395,34,18,7,SUP001,0.22
+P0236,Lightning Cable 1m Pro,Electronics & Accessories,Cables,493.83,621,4,3,8,SUP030,0.24
+P0237,Power Bank 10000 mAh Basic,Electronics & Accessories,Power Banks,,891,9,5,18,SUP032,0.23
+P0238,Power Bank 10000 mAh Plus,Electronics & Accessories,Power Banks,935.36,1120,6,4,18,SUP032,0.26
+P0239,Permanent Marker Standard,Stationery & Office,Pens & Markers,16.43,24,185,90,6,SUP035,0.15
+P0240,Fleece Blanket Pro Double,Home & Kitchen,Bedding,1210.54,1767,4,3,11,SUP023,0.17
+P0241,Desi Ghee Organic 500 ml,Grocery & Staples,Edible Oil,399.22,458,10,7,6,SUP005,0.24
+P0242,Ring Binder Eco,Stationery & Office,Files & Folders,,157,24,17,8,SUP037,0.17
+P0243,Amla Hair Oil Classic 200 ml,Personal Care,Hair Oil,86.92,125,130,55,9,SUP011,0.18
+P0244,Toor Dal Organic 1 kg,Grocery & Staples,Pulses,176.07,212,10,7,6,SUP007,0.21
+P0245,Knife Set Pro 3 pcs,Home & Kitchen,Kitchen Tools,419.84,627,6,4,11,SUP020,0.19
+P0246,Hair Conditioner Premium 180 ml,Personal Care,Shampoo,207.88,286,14,10,9,SUP018,0.21
+P0247,Wi-Fi Router Pro,Electronics & Accessories,Smart Devices,2830.06,3485,13,6,18,SUP032,0.24
+P0248,Smart Watch Basic,Electronics & Accessories,Smart Devices,1857.31,2500,3,2,12,SUP031,0.24
+P0249,Basmati Rice Premium 5 kg,Grocery & Staples,Rice,,805,12,8,7,SUP003,0.23
+P0250,Smart Plug Plus,Electronics & Accessories,Smart Devices,957.36,1245,6,4,18,SUP032,0.27
+P0251,Clear Bag Folder Standard 10 pcs,Stationery & Office,Files & Folders,86.26,146,19,14,9,SUP040,0.15
+P0252,Surge Protector Plus,Electronics & Accessories,Power Accessories,898.61,1118,16,8,9,SUP033,0.26
+P0253,Ruled Notebook Eco 172 pages,Stationery & Office,Notebooks,34.99,51,31,22,8,SUP039,0.14
+P0254,Ruled Notebook Standard 172 pages,Stationery & Office,Notebooks,30.87,45,34,24,9,SUP034,0.17
+P0255,Handwash Liquid Classic 200 ml,Personal Care,Soap,67.67,97,27,18,9,SUP018,0.22
+P0256,Refined Sugar Classic 1 kg,Grocery & Staples,Sugar & Salt,38.65,44,20,14,7,SUP010,0.2
+P0257,Permanent Marker Standard 10 pcs,Stationery & Office,Pens & Markers,123.63,203,16,12,6,SUP035,0.15
+P0258,Mustard Oil Organic 1 L,Grocery & Staples,Edible Oil,202.64,243,13,9,6,SUP005,0.21
+P0259,Gel Pen Black Eco 5 pcs,Stationery & Office,Pens & Markers,48.44,71,18,14,6,SUP035,0.16
+P0260,Neckband Headset Pro,Electronics & Accessories,Audio,1328.25,1757,6,4,18,SUP032,0.24
+P0261,Non-Stick Tawa Pro 28 cm,Home & Kitchen,Cookware,687.34,1066,4,3,11,SUP020,0.2
+P0262,Plastic Storage Jar Standard 1 L  ,Home & Kitchen,Storage,91.14,126,6,4,8,SUP021,0.2
+P0263,LED Bulb 9W Premium 4 pcs,Home & Kitchen,Lighting,354.73,490,4,3,9,SUP024,0.16
+P0264,Neckband Headset Basic,Electronics & Accessories,Audio,689.62,958,4,3,10,SUP028,0.23
+P0265,Steel Grater Premium,Home & Kitchen,Kitchen Tools,138.88,193,16,9,11,SUP020,0.19
+P0266,Steel Container Set Pro 5 pcs,Home & Kitchen,Storage,829.13,1189,4,3,8,SUP019,0.2
+P0267,Knife Set Premium 3 pcs,Home & Kitchen,Kitchen Tools,364.28,522,7,5,8,SUP019,0.18
+P0268,Plastic Storage Jar Pro 2 L,Home & Kitchen,Storage,253.33,379,9,6,8,SUP019,0.17
+P0269,Herbal Shampoo Classic 180 ml,Personal Care,Shampoo,114.24,157,20,14,9,SUP018,0.22
+P0270,LED Bulb 9W Standard 4 pcs,Home & Kitchen,Lighting,233.99,358,9,6,9,SUP024,0.17
+P0271,Fleece Blanket Standard Double,Home & Kitchen,Bedding,754.7,1069,4,3,11,SUP023,0.16
+P0272,Frying Pan Premium 26 cm,Home & Kitchen,Cookware,648.6,Rs.973,75,23,11,SUP020,0.16
+P0273,Steel Container Set Premium 3 pcs,Home & Kitchen,Storage,398.48,608,8,5,8,SUP019,0.17
+P0274,Floor Cleaner Standard 2 L,Home & Kitchen,Cleaning,257.97,385,4,3,6,SUP022,0.18
+P0275,Soft Toothbrush Classic,Personal Care,Oral Care,22.61,34,33,23,6,SUP015,0.2
+P0276,Ball Pen Blue Eco 10 pcs,Stationery & Office,Pens & Markers,39.14,59,46,30,6,SUP035,0.15
+P0277,Chart Paper Premium 10 sheets,Stationery & Office,Paper,49.97,90,27,19,9,SUP034,0.17
+P0218,Gel Pen Black Standard 5 pcs,Stationery & Office,Pens & Markers,40.41,59,21,16,6,SUP035,0.16
+P0278,Assam Tea Leaves Classic 250 g,Grocery & Staples,Tea & Coffee,113.95,137,50,25,8,SUP004,0.24
+P0279,Sandal Soap Herbal 125 g,Personal Care,Soap,45.8,62,115,54,9,SUP018,0.21
+P0280,Refined Sugar Organic 1 kg,Grocery & Staples,Sugar & Salt,53.7,65,17,12,7,SUP010,0.22
+P0281,Sandal Soap Classic 125 g,Personal Care,Soap,38.2,55,46,28,9,SUP018,0.21
+P0282,Refined Sugar Premium 1 kg,Grocery & Staples,Sugar & Salt,48.24,57,19,13,7,SUP002,0.24
+P0283,Cumin Seeds Classic 500 g,Grocery & Staples,Spices,160.95,193,20,13,8,SUP004,0.21
+P0284,Masala Namkeen Classic 400 g,Grocery & Staples,Snacks,72.96,87,14,10,7,SUP002,0.2
+P0285,Gel Pen Black Premium 10 pcs,Stationery & Office,Pens & Markers,84.05,147,34,22,6,SUP035,0.15
+P0286,Printer Paper A4 75 GSM Eco 500 sheets,Stationery & Office,Paper,223.74,360,44,25,9,SUP034,0.16
+P0287,Fluoride Toothpaste Herbal 200 g,Personal Care,Oral Care,145.07,204,17,12,6,SUP015,0.22
+P0288,Wax Crayons Standard 12 pcs,Stationery & Office,Art Supplies,41.38,62,74,42,6,SUP038,0.16
+P0289,Neem Soap Herbal 100 g,Personal Care,Soap,28.31,39,38,25,9,SUP018,0.21
+P0220,Assam Tea Leaves Organic 250 g,GROCERY & STAPLES,Tea & Coffee,173.94,200,19,12,7,SUP008,0.2
+P0290,Power Bank 10000 mAh Pro,Electronics & Accessories,Power Banks,1142.77,Rs.1537,10,5,18,SUP032,0.24
+P0291,Instant Coffee Classic 100 g,grocery & staples,Tea & Coffee,113.98,139,13,9,10,SUP006,0.21
+P0292,Fleece Blanket Premium Single,Home & Kitchen,Bedding,632.69,1001,5,3,11,SUP023,0.17
+P0293,Spiral Notebook A4 Eco,Stationery & Office,Notebooks,77.59,134,26,18,9,SUP034,0.15
+P0294,Ruled Notebook Standard 240 pages,Stationery & Office,Notebooks,38.24,Rs.63,28,20,9,SUP034,0.17
+P0295,Red Chilli Powder Premium 500 g,Grocery & Staples,Spices,174.05,198,11,8,8,SUP004,0.23
+P0296,Printer Paper A4 75 GSM Standard 500 sheets,Stationery & Office,Paper,198.96,325,49,27,9,SUP034,0.16
+P0297,Roasted Peanuts Classic 500 g,Grocery & Staples,Snacks,91.16,104,18,12,7,SUP002,0.22
+P0298,Green Tea Bags Classic 25 pcs,Grocery & Staples,Tea & Coffee,139.18,164,23,14,10,SUP006,0.24
+P0299,Ball Pen Blue Eco 50 pcs,Stationery & Office,Pens & Markers,160.62,247,74,38,6,SUP035,0.13
+P0300,Emergency Light Pro,Home & Kitchen,Lighting,890.2,1443,3,2,9,SUP024,0.17
+P0117,Red Chilli Powder Organic 100 g,Grocery & Staples,Spices,43.54,52,20,14,8,SUP004,0.24
+P0184,Fleece Blanket Pro Single,Home & Kitchen,Bedding,919.64,1270,6,4,11,SUP023,0.2

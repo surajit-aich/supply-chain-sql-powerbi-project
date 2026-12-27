@@ -1,0 +1,44 @@
+supplier_id,supplier_name,city,state,contact_email,phone
+SUP001,Kaveri Agro Foods Pvt. Ltd.,Mysore,Karnataka,orders@kaveriagrofoods.co.in,7278158901
+SUP002,Shree Ganesh Traders,Indore,Madhya Pradesh,orders@shreeganeshtraders.co.in,+91 98994 10119
+SUP003,Punjab Grain Mills,Karnal,Haryana,sales@punjabgrainmills.co.in,8195085987
+SUP004,Malabar Spice Exports,Kochi,Kerala,supply@malabarspiceexports.co.in,9662765128
+SUP005,Gir Dairy Products,Rajkot,Gujarat,sales@girdairyproducts.co.in,08644521826
+SUP006,Assam Valley Tea Co.,Jorhat,Assam,supply@assamvalleytea.co.in,86568-79356
+SUP007,Deccan Pulses Corporation,Latur,Maharashtra,sales@deccanpulsescorporation.co.in,7562655261
+SUP008,Nilgiri Coffee Estates,Coimbatore,Tamil Nadu,supply@nilgiricoffeeestates.co.in,+91 87403 16440
+SUP009,Sahyadri Oil Mills,Kolhapur,Maharashtra,orders@sahyadrioilmills.co.in,88461-14212
+SUP010,Ganga Sugar Industries,Meerut,Uttar Pradesh,sales@gangasugarindustries.co.in,+91 83929 05894
+SUP011,Vedic Care Industries,Baddi,Himachal Pradesh,supply@vediccareindustries.co.in,8091091439
+SUP012,Sparkle Cosmetics Pvt. Ltd.,Vapi,Gujarat,ORDERS@SPARKLECOSMETICS.CO.IN,89451-62961
+SUP013,Coastal Coconut Products,Kozhikode,Kerala,supply@coastalcoconutproducts.co.in,9379324202
+SUP014,Ujjwal Soap Works,Kanpur,Uttar Pradesh,supply@ujjwalsoapworks.co.in,08629332940
+SUP015,Fresh Smile Oral Care,Daman,Dadra and Nagar Haveli and Daman and Diu,supply@freshsmileoralcare.co.in,7304674187
+SUP016,Aroma Fragrances Ltd.,Kannauj,Uttar Pradesh,supply@aromafragrances.co.in,8018956428
+SUP017,Silk Touch Personal Care,Hyderabad,Telangana,SUPPLY@SILKTOUCHPERSONALCARE.CO.IN,+91 89569 00046
+SUP018,Green Leaf Ayurveda,Haridwar,Uttarakhand,sales@greenleafayurveda.co.in,7419337048
+SUP019,Rajkot Steel Utensils,Rajkot,Gujarat,orders@rajkotsteelutensils.co.in,9581492744
+SUP020,Moradabad Metal Crafts,Moradabad,Uttar Pradesh,orders@moradabadmetalcrafts.co.in,7315328584
+SUP021,Polyware Plastics Pvt. Ltd.,Silvassa,Dadra and Nagar Haveli and Daman and Diu,supply@polywareplastics.co.in,8565693894
+SUP022,CleanHome Chemicals,Ankleshwar,Gujarat,sales@cleanhomechemicals.co.in,+91 84360 05225
+SUP023,Panipat Home Textiles,Panipat,Haryana,accounts@panipathometextiles.co.in,08730192631
+SUP024,BrightLite Electricals,Noida,Uttar Pradesh,SUPPLY@BRIGHTLITEELECTRICALS.CO.IN,+91 97246 70881
+SUP025,Jaipur Kitchen Essentials,Jaipur,Rajasthan,accounts@jaipurkitchenessentials.co.in,7155434917
+SUP026,Coimbatore Cookware Works,Coimbatore,Tamil Nadu,sales@coimbatorecookwareworks.co.in,9476192243
+SUP027,Volt Tech Components,Noida,Uttar Pradesh,ACCOUNTS@VOLTTECHCOMPONENTS.CO.IN,73342-32536
+SUP028,SoundWave Electronics,Sriperumbudur,Tamil Nadu,SUPPLY@SOUNDWAVEELECTRONICS.CO.IN,7151163046
+SUP029,PowerCell Industries,Bengaluru,Karnataka,sales@powercellindustries.co.in,9149589143
+SUP030,Linkwire Cables Pvt. Ltd.,Pune,Maharashtra,accounts@linkwirecables.co.in,09771614674
+SUP031,Smart Home Devices India,Gurugram,Haryana,sales@smarthomedevicesindia.co.in,7134291455
+SUP032,Eastlink Imports,Mumbai,Maharashtra,accounts@eastlinkimports.co.in,+91 76002 24677
+SUP033,Electro Safe Accessories,Hyderabad,Telangana,accounts@electrosafeaccessories.co.in,8193650713
+SUP034,Kolkata Paper Mills,Kolkata,West Bengal,accounts@kolkatapapermills.co.in,+91 88576 42141
+SUP035,Inkwell Pens Pvt. Ltd.,Ahmedabad,Gujarat,sales@inkwellpens.co.in,+91 76721 52229
+SUP036,Sivakasi Printers and Stationers,Sivakasi,Tamil Nadu,supply@sivakasiprintersstationers.co.in,7034458127
+SUP037,OfficeMate Supplies,Delhi,Delhi,accounts@officematesupplies.co.in,7662861680
+SUP038,Rainbow Art Materials,Mumbai,Maharashtra,sales@rainbowartmaterials.co.in,+91 81241 28356
+SUP039,Bharat Notebook Co.,Nagpur,Maharashtra,sales@bharatnotebook.co.in,8331759354
+SUP040,Premier Files and Folders,Ludhiana,Punjab,ORDERS@PREMIERFILESFOLDERS.CO.IN,7712538574
+SUP007,Deccan  Pulses Corporation ,Latur,Maharashtra,SALES@DECCANPULSESCORPORATION.CO.IN,07562655261
+SUP018,Green  Leaf Ayurveda ,Haridwar,Uttarakhand,SALES@GREENLEAFAYURVEDA.CO.IN,07419337048
+SUP033,Electro  Safe Accessories ,Hyderabad,Telangana,ACCOUNTS@ELECTROSAFEACCESSORIES.CO.IN,08193650713

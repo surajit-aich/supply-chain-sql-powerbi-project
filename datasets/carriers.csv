@@ -1,0 +1,6 @@
+carrier_id,carrier_name,transport_mode,sla_on_time_target
+CR01,Swiftline Logistics,Road,95%
+CR02,Garuda Air Cargo,Air,0.97
+CR03,Rail Setu Freight,Rail,90%
+CR04,Metro Dash Couriers,Road,0.96
+CR05,Highway King Transport,road,0.92

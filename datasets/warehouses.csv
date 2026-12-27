@@ -1,0 +1,9 @@
+warehouse_id,warehouse_name,city,state,region,capacity_units
+WH01,Delhi NCR Hub,Gurgaon,Haryana,North,26000
+WH02,Mumbai hub,Bhiwandi,Maharashtra,West,34000 units
+WH03,Ahmedabad Hub,Ahmedabad,Gujarat,West,37000
+WH04, Pune Hub,Pune,Maharashtra,West,30000
+WH05,Bengaluru Hub,Bengaluru,Karnataka,south,25000
+WH06,Chennai Hub,Chennai,Tamil Nadu,South,31000 units
+WH07,HYDERABAD HUB,Hyderabad,Telangana,South,34000
+WH08,Kolkata Hub,Kolkata,West Bengal,East,27000 Units

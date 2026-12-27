@@ -1,0 +1,71 @@
+table_name,column_name,clean_data_type,meaning
+customer_orders,order_id,VARCHAR(10),Sales order number. One order has 1 to 5 lines
+customer_orders,order_line_no,INT,Line number inside the order. order_id + order_line_no is unique
+customer_orders,order_date,DATE,Date the customer placed the order
+customer_orders,customer_id,VARCHAR(10),Customer code (no customer table is given)
+customer_orders,customer_city,VARCHAR(50),City the order is delivered to
+customer_orders,customer_state,VARCHAR(50),State of the delivery city
+customer_orders,region,VARCHAR(10),Sales region of the delivery city: North / South / East / West / Central
+customer_orders,warehouse_id,VARCHAR(4),Warehouse that sends this line. Links to warehouses
+customer_orders,product_id,VARCHAR(5),Product ordered. Links to products
+customer_orders,ordered_qty,INT,Units the customer ordered
+customer_orders,unit_price,"DECIMAL(10,2)",List price per unit in rupees before discount
+customer_orders,discount,"DECIMAL(5,4)",Discount on the line as a fraction (0.05 means 5 percent)
+customer_orders,promised_date,DATE,Delivery date promised to the customer
+customer_orders,ship_date,DATE,Date the line left the warehouse. Blank when the line was cancelled
+customer_orders,delivered_date,DATE,Date the customer received it. Blank when cancelled or still in transit
+customer_orders,delivered_qty,INT,Units the customer received. 0 when cancelled. Blank when still in transit
+customer_orders,carrier_id,VARCHAR(4),Transport company booked for the line. Links to carriers
+customer_orders,freight_cost,"DECIMAL(10,2)",Transport cost of the line in rupees. 0 when cancelled
+customer_orders,order_status,VARCHAR(20),Delivered (all units) / Partially Delivered (only some units sent - the rest was dropped) / Cancelled (nothing sent) / In Transit (shipped but not delivered by 31 Dec 2025)
+stock_levels,snapshot_date,DATE,Day of the stock count
+stock_levels,warehouse_id,VARCHAR(4),Warehouse. Links to warehouses
+stock_levels,product_id,VARCHAR(5),Product. Links to products
+stock_levels,on_hand_qty,INT,Units in stock at the end of the day. Every product at every warehouse every day
+stock_movements,movement_id,VARCHAR(10),Unique id of the stock movement
+stock_movements,movement_timestamp,DATETIME,Date and time the stock changed
+stock_movements,movement_type,VARCHAR(10),RECEIPT = goods in from a supplier / DISPATCH = goods out to a customer / ADJUSTMENT = damage write-off or stock count correction
+stock_movements,warehouse_id,VARCHAR(4),Warehouse. Links to warehouses
+stock_movements,product_id,VARCHAR(5),Product. Links to products
+stock_movements,quantity,INT,Units: positive = stock goes up / negative = stock goes down
+stock_movements,reference_id,VARCHAR(15),Source of the movement: SO-order-line for dispatches / PO-po-line for receipts / DMG- (damage) or CC- (count correction) for adjustments
+supplier_deliveries,po_id,VARCHAR(10),Purchase order number
+supplier_deliveries,po_line_no,INT,Line number inside the purchase order. po_id + po_line_no is unique
+supplier_deliveries,po_date,DATE,Date the purchase order was raised
+supplier_deliveries,supplier_id,VARCHAR(6),Supplier. Links to suppliers
+supplier_deliveries,warehouse_id,VARCHAR(4),Warehouse the goods go to. Links to warehouses
+supplier_deliveries,product_id,VARCHAR(5),Product. Links to products
+supplier_deliveries,ordered_qty,INT,Units ordered from the supplier
+supplier_deliveries,unit_cost,"DECIMAL(10,2)",Purchase cost per unit in rupees
+supplier_deliveries,promised_date,DATE,Arrival date the supplier promised
+supplier_deliveries,received_date,DATE,Date the goods arrived. Blank when Open or Cancelled
+supplier_deliveries,received_qty,INT,Units that arrived (including rejected units). Blank when Open or Cancelled
+supplier_deliveries,rejected_qty,INT,Units refused at the quality check and sent back. They never enter stock. Blank when Open or Cancelled
+supplier_deliveries,po_status,VARCHAR(20),Received (all units arrived) / Partially Received (fewer units arrived) / Open (not arrived by 31 Dec 2025) / Cancelled
+products,product_id,VARCHAR(5),Unique product code
+products,product_name,VARCHAR(60),Product name
+products,category,VARCHAR(30),One of 5 categories
+products,sub_category,VARCHAR(30),Product group inside the category
+products,unit_cost,"DECIMAL(10,2)",Purchase cost per unit in rupees (same as in supplier_deliveries)
+products,unit_price,"DECIMAL(10,2)",Selling list price per unit in rupees
+products,reorder_point,INT,When stock at a warehouse falls to this level a purchase order is raised. Same number at all 8 warehouses
+products,safety_stock,INT,Buffer stock included in the reorder point
+products,standard_lead_time_days,INT,Usual days from purchase order to arrival
+products,primary_supplier_id,VARCHAR(6),Supplier that supplies this product. Links to suppliers
+products,holding_cost_rate,"DECIMAL(4,2)",Yearly cost of keeping one unit in stock as a fraction of unit_cost (0.20 means 20 percent a year)
+suppliers,supplier_id,VARCHAR(6),Unique supplier code
+suppliers,supplier_name,VARCHAR(60),Supplier company name
+suppliers,city,VARCHAR(50),Supplier city
+suppliers,state,VARCHAR(50),Supplier state
+suppliers,contact_email,VARCHAR(80),Order contact email
+suppliers,phone,VARCHAR(10),10 digit phone number
+warehouses,warehouse_id,VARCHAR(4),Unique warehouse code
+warehouses,warehouse_name,VARCHAR(30),Warehouse name
+warehouses,city,VARCHAR(50),Warehouse city
+warehouses,state,VARCHAR(50),Warehouse state
+warehouses,region,VARCHAR(10),Region the warehouse sits in
+warehouses,capacity_units,INT,Most units the warehouse can hold
+carriers,carrier_id,VARCHAR(4),Unique transport company code
+carriers,carrier_name,VARCHAR(40),Transport company name
+carriers,transport_mode,VARCHAR(10),Road / Air / Rail
+carriers,sla_on_time_target,"DECIMAL(4,2)",Share of deliveries the carrier promised to deliver on time (0.95 means 95 percent)

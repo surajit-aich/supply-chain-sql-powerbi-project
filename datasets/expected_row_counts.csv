@@ -1,0 +1,9 @@
+table_name,raw_rows,clean_rows
+customer_orders,151500,150000
+stock_levels,1753200,1754400
+stock_movements,179307,179307
+supplier_deliveries,24027,23789
+products,304,300
+suppliers,43,40
+warehouses,8,8
+carriers,5,5
