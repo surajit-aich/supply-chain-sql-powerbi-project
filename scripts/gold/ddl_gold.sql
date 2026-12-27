@@ -4,10 +4,12 @@ DDL Script: Create Gold Views
 ===============================================================================
 Script purpose:
     This script creates the gold layer as views on top of the silver tables.
-    The gold layer is a galaxy schema: 4 facts that share the same dimensions.
-    (products, warehouses, suppliers, carriers, customer cities) and facts
-    record what happened (customer orders, daily stock, purchase orders and
-    stock movements). Power BI reads its data from these views.
+    The gold layer is a galaxy schema: four facts that share dim_product and
+    dim_warehouse, plus three dimensions that each belong to one fact.
+    Dimensions describe the business (products, warehouses, suppliers,
+    carriers, customer cities) and facts record what happened (customer
+    orders, daily stock, purchase orders and stock movements). Power BI
+    reads its data from these views.
 
 What it creates:
     Dimensions
